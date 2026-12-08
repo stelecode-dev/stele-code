@@ -1,0 +1,9 @@
+work/
+dist/
+build.log
+*.zip
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
